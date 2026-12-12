@@ -10,6 +10,6 @@ I'm building **GemX**: the Atari's TOS, MiNT and GEM on the Linux kernel. It's t
 | 🧩 [**AES-X**](https://github.com/panospodimatas/AES-X) | The SDK: GEM's AES and VDI, natively on Windows, Linux, FreeBSD, NetBSD, GemX and the web, with VCL-style components, in C, C++, Pascal or Basic. | [Try it in your browser](https://panospodimatas.github.io/GemX/aesx/#try) |
 | 🛠️ [**AESBuilder**](https://github.com/panospodimatas/AESBuilder) | The IDE: draw a form, write the handler, press Run. It has a form designer, an Object Inspector, code help, a debugger and cross-builds for every system. | [Website](https://panospodimatas.github.io/GemX/aesbuilder/) |
 
-Also: [panorama-FreeBSD](https://github.com/panospodimatas/panorama-FreeBSD), FreeBSD tips and tricks.
+
 
 None of it is released yet, so follow along on GitHub. 🚀
