@@ -2,7 +2,7 @@
 
 I'm building **GemX**: the Atari's TOS, MiNT and GEM on the Linux kernel. It's the desktop you remember, secure by default, on hardware you own today. Around it are the SDK and the IDE its own applications are written with.
 
-[![GemX's desktop](https://panospodimatas.github.io/GemX/images/gemx-desktop.png)](https://panospodimatas.github.io/GemX/)
+[![GemX desktop with Applications, Calendar, Notepad and Activity open](images/gemx-desktop.png)](https://panospodimatas.github.io/GemX/)
 
 | Project | What it is | |
 |---|---|---|
