@@ -12,4 +12,4 @@ I'm building **GemX**: the Atari's TOS, MiNT and GEM on the Linux kernel. It's t
 
 
 
-None of it is released yet: the [roadmap](https://panospodimatas.github.io/GemX/#roadmap) shows what the first release brings. Follow along on GitHub. 🚀
+None of it is released yet: the [roadmap](https://panospodimatas.github.io/GemX/#roadmap) shows what the first release brings, and the optional components that follow it: `git`, Python, Perl and other extras you add only if you want them. Follow along on GitHub. 🚀
